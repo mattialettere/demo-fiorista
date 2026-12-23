@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="it" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Prenota la consulenza | Atelier Fiorile</title>
+<meta name="description" content="Scegli il giorno e l&#39;orario che preferisci.">
+<meta name="keywords" content="floral designer, allestimenti floreali matrimonio, fiori eventi, bouquet sposa"><meta name="theme-color" content="#4F6B4A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atelier Fiorile">
+<meta property="og:title" content="Prenota la consulenza | Atelier Fiorile">
+<meta property="og:description" content="Scegli il giorno e l&#39;orario che preferisci.">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prenota la consulenza | Atelier Fiorile">
+<meta name="twitter:description" content="Scegli il giorno e l&#39;orario che preferisci.">
+<link rel="icon" href="images/3a80a03a8fcd46f3a2ef856ceec112d0.webp"><style>
+:root{--primary:#4F6B4A;--on-primary:#ffffff;--accent:#4F6B4A;--bg:#fffaf5;--surface:#ffffff;--text:#2b211b;--muted:#6b5b50;--soft:#eae9e0;--border:#dfd9d4}
+</style>
+<link rel="stylesheet" href="site-assets/site.css?v=2">
+<link rel="stylesheet" href="site-assets/theme-floral.css?v=2"></head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<p class="ribbon">Anteprima del sito · contenuti di esempio</p><header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">
+<img src="images/3a80a03a8fcd46f3a2ef856ceec112d0.webp" alt="" width="40" height="40">      <span>Atelier Fiorile</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Servizi</a></li>
+        <li><a href="about.html">Chi siamo</a></li>
+        <li><a href="gallery.html">Portfolio</a></li>
+        <li><a href="reviews.html">Recensioni</a></li>
+        <li><a href="contact.html">Contatti e preventivo</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html#contact-form">Richiedi consulenza</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="section page-head">
+  <div class="wrap narrow">
+    <h1>Prenota la consulenza</h1>
+    <p class="lead">Scegli il giorno e l&#39;orario che preferisci.</p>
+  </div>
+</section>
+<section class="section tight">
+  <div class="wrap narrow booking" id="booking">
+    <noscript><p class="notice">La prenotazione online richiede JavaScript. Puoi anche prenotare per telefono o WhatsApp.</p></noscript>
+
+    <fieldset class="step" id="step-service">
+      <legend>1. Servizio</legend>
+      <div class="choices services-choices">
+        <label class="choice">
+          <input type="radio" name="service" value="6" data-duration="45"
+checked>
+          <span><strong>Consulenza</strong><small>45 min · Gratuita</small></span>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset class="step" id="step-day" hidden>
+      <legend>2. Giorno</legend>
+      <div class="days" role="radiogroup"></div>
+    </fieldset>
+
+    <fieldset class="step" id="step-time" hidden>
+      <legend>3. Orario</legend>
+      <p class="step-msg" role="status" aria-live="polite"></p>
+      <div class="times"></div>
+    </fieldset>
+
+    <form class="step form" id="step-details" hidden>
+      <fieldset>
+        <legend>4. I tuoi dati</legend>
+        <p class="summary" aria-live="polite"></p>
+        <label>Nome e cognome<input name="customer_name" required minlength="2" maxlength="80" autocomplete="name"></label>
+        <label>Telefono<input name="customer_phone" type="tel" required minlength="5" maxlength="30" autocomplete="tel"></label>
+        <label>Email (facoltativa)<input name="customer_email" type="email" maxlength="120" autocomplete="email"></label>
+        <label>Note (facoltative)<textarea name="notes" maxlength="500" rows="3"></textarea></label>
+        <p class="small">La consulenza è gratuita.</p>
+        <p class="form-error" role="alert"></p>
+        <button class="btn btn-primary btn-big" type="submit">Conferma prenotazione</button>
+      </fieldset>
+    </form>
+
+    <div class="card result" id="result" hidden tabindex="-1">
+      <h2 class="result-title"></h2>
+      <p class="result-text"></p>
+      <p class="label">Codice prenotazione</p>
+      <p class="code"></p>
+      <p class="notice">Demo: prenotazione simulata, non è stata registrata.</p>
+      <p class="small">Conserva questo codice per controllare o annullare la prenotazione.</p>
+      <a class="btn btn-ghost" href="book.html">Prenota un altro appuntamento</a>
+    </div>
+
+    <details class="card manage">
+      <summary>Hai già prenotato?</summary>
+      <p>Inserisci il codice per controllare o annullare la prenotazione.</p>
+      <form class="form manage-form">
+        <label>Codice prenotazione<input name="code" required minlength="4" maxlength="12" autocapitalize="characters"></label>
+        <button class="btn btn-ghost" type="submit">Cerca prenotazione</button>
+      </form>
+      <div class="manage-result" aria-live="polite"></div>
+    </details>
+  </div>
+</section>
+<script id="book-data" type="application/json">{"info": {"booking_horizon_days": 60, "business_name": "Atelier Fiorile", "currency": "EUR", "open_weekdays": [0, 1, 2, 3, 4, 5], "payment_mode": "on_site", "require_approval": true, "today": "2026-12-23"}, "preselected": null, "t": {"about_title": "Chi siamo", "address": "Indirizzo", "area": "Zona servita", "ask_quote": "Preventivo", "back_home": "Torna alla home", "book": "Prenota", "book_another": "Prenota un altro appuntamento", "book_consult": "Fissa la consulenza", "book_intro": "Scegli il giorno e l\u0027orario che preferisci.", "book_now": "Richiedi consulenza", "book_title": "Prenota la consulenza", "booking_code": "Codice prenotazione", "booking_code_hint": "Conserva questo codice per controllare o annullare la prenotazione.", "booking_confirmed_title": "La tua prenotazione \u00e8 confermata", "booking_pending_text": "Ti confermeremo a breve la consulenza.", "booking_pending_title": "Richiesta di prenotazione inviata", "budget": "Budget indicativo", "budgets": "Fino a 500 \u20ac|500 \u2013 1.500 \u20ac|1.500 \u2013 3.500 \u20ac|Oltre 3.500 \u20ac|Da definire", "call": "Chiama", "cancel_booking": "Annulla prenotazione", "cancel_confirm": "Vuoi davvero annullare questa prenotazione?", "cancelled": "La prenotazione \u00e8 stata annullata.", "cat_bouquet": "Bouquet", "cat_eventi": "Eventi", "cat_matrimoni": "Matrimoni", "change": "Cambia", "choose": "Scegli\u2026", "closed": "Chiuso", "closed_today": "Oggi chiuso", "confirm_booking": "Conferma prenotazione", "contact_title": "Contatti e preventivo", "cta_text": "Raccontaci il tuo evento: ti prepariamo una proposta su misura.", "cta_title": "Hai una data in mente?", "day_closed": "Chiuso in questo giorno.", "directions": "Indicazioni stradali", "email": "Email", "err_generic": "Qualcosa \u00e8 andato storto. Riprova.", "err_slot_taken": "Peccato, quell\u0027orario \u00e8 appena stato preso. Scegline un altro.", "event_date": "Data dell\u0027evento", "event_location": "Luogo", "event_type": "Tipo di evento", "event_types": "Matrimoni,Eventi privati,Eventi aziendali,Bouquet e composizioni,Workshop floreali,Altro", "field_email": "Email (facoltativa)", "field_name": "Nome e cognome", "field_notes": "Note (facoltative)", "field_phone": "Telefono", "filter_all": "Tutti", "filter_label": "Filtra le foto", "follow_us": "Seguici", "footer_rights": "Tutti i diritti riservati.", "form_contact": "Telefono o email", "form_error": "Non \u00e8 stato possibile inviare la richiesta. Controlla i campi e riprova.", "form_intro": "Raccontaci data, luogo e idea: ti rispondiamo e, se vuoi, fissiamo una consulenza.", "form_message": "Note", "form_name": "Nome", "form_privacy": "Usiamo i tuoi dati solo per rispondere a questa richiesta.", "form_send": "Invia richiesta", "form_sending": "Invio in corso\u2026", "form_sent": "Grazie! La tua richiesta \u00e8 stata inviata: ti ricontatteremo presto.", "form_title": "Richiedi un preventivo", "form_too_many": "Troppe richieste da questa connessione. Riprova pi\u00f9 tardi o chiamaci.", "free": "Gratis", "from_label": "", "gallery_intro": "Lavori recenti. Tocca un\u0027immagine per ingrandirla.", "gallery_title": "Portfolio", "guests": "Numero di ospiti", "hours_title": "Orari di apertura", "lang": "it", "loading": "Caricamento\u2026", "manage_find": "Cerca prenotazione", "manage_intro": "Inserisci il codice per controllare o annullare la prenotazione.", "manage_not_found": "Nessuna prenotazione con questo codice.", "manage_title": "Hai gi\u00e0 prenotato?", "map_consent": "La mappa viene caricata da OpenStreetMap solo quando la richiedi.", "map_title": "Mappa", "menu": "Menu", "nav_about": "Chi siamo", "nav_contact": "Contatti e preventivo", "nav_gallery": "Portfolio", "nav_home": "Home", "nav_reviews": "Recensioni", "nav_services": "Servizi", "no_js": "La prenotazione online richiede JavaScript. Puoi anche prenotare per telefono o WhatsApp.", "no_times": "Nessun orario libero in questo giorno.", "not_found_text": "La pagina che cerchi non esiste.", "not_found_title": "Pagina non trovata", "pay_at_shop": "La consulenza \u00e8 gratuita.", "phone": "Telefono", "preview_ribbon": "Anteprima del sito \u00b7 contenuti di esempio", "quick_contacts": "Contattaci", "rating_label": "{n} stelle su 5", "reviews_title": "Dicono di noi", "sample_review": "Recensione di esempio", "see_all_services": "Tutti i servizi", "see_gallery": "Vedi il portfolio", "see_reviews": "Leggi tutte le recensioni", "selected": "selezionato", "services_intro": "Le fasce di prezzo sono indicative: il preventivo si fa sul tuo evento.", "services_title": "Servizi", "show_map": "Mostra mappa", "skip": "Vai al contenuto", "status_cancelled": "Annullata", "status_completed": "Completata", "status_confirmed": "Confermata", "status_no_show": "Non presentato", "status_pending": "In attesa di conferma", "status_pending_payment": "In attesa di pagamento", "status_rejected": "Non accettata", "step_day": "2. Giorno", "step_details": "4. I tuoi dati", "step_service": "1. Servizio", "step_time": "3. Orario", "today": "Oggi", "today_hours": "Aperto oggi", "weekdays": "Luned\u00ec,Marted\u00ec,Mercoled\u00ec,Gioved\u00ec,Venerd\u00ec,Sabato,Domenica", "whatsapp": "WhatsApp"}}</script>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <p class="footer-name">Atelier Fiorile</p>
+<p>Via di Esempio 8, Milano (indirizzo di esempio)</p><p>Zona servita: Milano e provincia (esempio)</p>      <p data-today></p>
+    </div>
+    <div class="footer-links">
+<a href="tel:+390000000000">+39 000 000 0000</a><a href="mailto:ciao@atelierfiorile.example.com">ciao@atelierfiorile.example.com</a><a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a>    </div>
+  </div>
+  <p class="wrap copy">© Atelier Fiorile. Tutti i diritti riservati.</p>
+</footer>
+
+<nav class="actionbar" aria-label="Contattaci">
+  <a class="action action-book" href="contact.html#contact-form">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Richiedi consulenza</span>
+  </a>
+  <a class="action" href="tel:+390000000000" aria-label="Chiama +39 000 000 0000">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+    <span>Chiama</span>
+  </a>
+  <a class="action" href="https://wa.me/390000000000?text=Ciao%2C%20vorrei%20informazioni%20per%20un%20allestimento%20floreale." rel="noopener" target="_blank" aria-label="WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M4 20l1.3-3.9A8.5 8.5 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.5c.3 2 2 3.8 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>WhatsApp</span>
+  </a>
+</nav>
+<script src="site-assets/demo-data.js" defer></script>
+<script src="site-assets/demo.js" defer></script>
+<script src="site-assets/site.js?v=2" defer></script>
+<script src="site-assets/book.js?v=2" defer></script></body>
+</html>
